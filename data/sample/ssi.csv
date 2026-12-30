@@ -1,0 +1,7 @@
+counterparty_id,counterparty_name,custodian,bic,account_number,place_of_settlement,valid_from
+CP-001,Alder Capital Markets,Fictional Custody Bank A,FCBAINBBXXX,40012345678901,NSDL,2026-01-01
+CP-002,Birchwood Securities,Fictional Custody Bank B,FCBBINBBXXX,40023456789012,NSDL,2026-03-15
+CP-003,Cedar Point Brokers,Fictional Custody Bank A,FCBAINBBXXX,40034567890123,CDSL,2025-11-01
+CP-004,Driftwood Asset Mgmt,Fictional Custody Bank C,FCBCINBBXXX,40045678901234,NSDL,2026-06-30
+CP-005,Elm Street Trading,Fictional Custody Bank B,FCBBINBBXXX,40056789012345,CDSL,2026-02-10
+CP-006,Fernhill Partners,Fictional Custody Bank C,FCBCINBBXXX,40067890123456,NSDL,2026-08-01

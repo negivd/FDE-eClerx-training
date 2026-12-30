@@ -1,0 +1,98 @@
+[
+  {
+    "break_id": "BRK-0001",
+    "trade_id": "T-1001",
+    "counterparty_id": "CP-001",
+    "raised_at": "2026-12-22T07:45:00+05:30",
+    "source": "break_file",
+    "description": "SSI mismatch: counterparty settlement instructions quote a different depository account.",
+    "field": "account_number",
+    "our_value": "40012345678901",
+    "their_value": "40012345670000",
+    "email_id": null
+  },
+  {
+    "break_id": "BRK-0002",
+    "trade_id": "T-1003",
+    "counterparty_id": "CP-003",
+    "raised_at": "2026-12-22T08:10:00+05:30",
+    "source": "break_file",
+    "description": "Block trade allocation missing: 800 shares booked to block account, no sub-account allocation received.",
+    "field": "allocation",
+    "our_value": "ACC-BLOCK-01:800",
+    "their_value": "",
+    "email_id": null
+  },
+  {
+    "break_id": "BRK-0003",
+    "trade_id": "T-1004",
+    "counterparty_id": "CP-004",
+    "raised_at": "2026-12-23T07:30:00+05:30",
+    "source": "break_file",
+    "description": "Price mismatch between our booking and the counterparty confirmation.",
+    "field": "price",
+    "our_value": "276.10",
+    "their_value": "276.01",
+    "email_id": null
+  },
+  {
+    "break_id": "BRK-0004",
+    "trade_id": "T-1006",
+    "counterparty_id": "CP-005",
+    "raised_at": "2026-12-23T09:00:00+05:30",
+    "source": "break_file",
+    "description": "Unmatched confirmation: counterparty has not affirmed the trade, settlement date tomorrow.",
+    "field": "affirmation",
+    "our_value": "AFFIRMED",
+    "their_value": "NOT_RECEIVED",
+    "email_id": null
+  },
+  {
+    "break_id": "BRK-0005",
+    "trade_id": "T-1007",
+    "counterparty_id": "CP-006",
+    "raised_at": "2026-12-23T10:20:00+05:30",
+    "source": "email",
+    "description": "Corporate action: stock split announced on the security, counterparty quantity differs from entitlement.",
+    "field": "quantity",
+    "our_value": "700",
+    "their_value": "1400",
+    "email_id": "EM-0001"
+  },
+  {
+    "break_id": "BRK-0006",
+    "trade_id": "T-1010",
+    "counterparty_id": "CP-004",
+    "raised_at": "2026-12-24T11:00:00+05:30",
+    "source": "break_file",
+    "description": "Insufficient securities: seller holdings short of delivery quantity on settlement date.",
+    "field": "holdings",
+    "our_value": "6000",
+    "their_value": "4500",
+    "email_id": null
+  },
+  {
+    "break_id": "BRK-0007",
+    "trade_id": "T-1002",
+    "counterparty_id": "CP-002",
+    "raised_at": "2026-12-22T12:05:00+05:30",
+    "source": "email",
+    "description": "SSI mismatch reported by counterparty email: they ask us to settle to a new account.",
+    "field": "account_number",
+    "our_value": "40023456789012",
+    "their_value": "99988877766655",
+    "email_id": "EM-0002"
+  },
+  {
+    "break_id": "BRK-0008",
+    "trade_id": "T-1009",
+    "counterparty_id": "CP-003",
+    "raised_at": "2026-12-23T13:40:00+05:30",
+    "source": "break_file",
+    "description": "Status unclear, see ticket notes.",
+    "field": "",
+    "our_value": "",
+    "their_value": "",
+    "email_id": null
+  }
+]

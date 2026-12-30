@@ -1,0 +1,3 @@
+{"qa_id": "QA-001", "question": "Can we change a counterparty's SSI because they asked by email?", "expected_answer": "No. An SSI change requested by email needs a call-back to a known contact and four-eyes approval.", "doc_id": "SOP-001", "section": "Steps"}
+{"qa_id": "QA-002", "question": "When is the Settlement Core batch file cut-off?", "expected_answer": "18:00 IST, with the response file back by 20:00 IST.", "doc_id": "SOP-002", "section": "Cut-off"}
+{"qa_id": "QA-003", "question": "Who decides on borrowing when the seller has insufficient securities?", "expected_answer": "A human on the funding desk, never the copilot.", "doc_id": "SOP-003", "section": "Insufficient securities"}
