@@ -14,7 +14,7 @@
 | # | Gate criterion | Evidence | Status |
 |---|----------------|----------|--------|
 | G-1 | Stakeholder map and a problem statement with measurable success criteria are **accepted by the client role-player** | [Stakeholder map v1.1](../../docs/01-discovery/01-stakeholder-map.md) · [Problem statement v1.1](../../docs/01-discovery/06-problem-statement.md) · [Success criteria](../../docs/01-discovery/05-success-criteria.md) | ⚠️ Content complete; **confirmation pending** |
-| G-2 | Options matrix with cost and value rationale is complete, and a preferred option is recommended | [Trade-off matrix](../../docs/03-options/03-options-tradeoff-matrix.md) (B preferred, 4.15) · [Cost model](../../docs/02-value/03-token-and-cost-model.md) · [ROI v1.1](../../docs/02-value/02-roi-model-v1.md) · [ADR-001](../../docs/04-architecture/ADR-001-solution-option.md) | ✅ Complete (calculator links pending) |
+| G-2 | Options matrix with cost and value rationale is complete, and a preferred option is recommended | [Trade-off matrix](../../docs/03-options/03-options-tradeoff-matrix.md) (B preferred, 4.15) · [Cost model](../../docs/02-value/03-token-and-cost-model.md) · [ROI v1.2](../../docs/02-value/02-roi-model-v1.md) · [Try-it log](../../docs/03-options/04-day4-try-it-log.md) · [ADR-001](../../docs/04-architecture/ADR-001-solution-option.md) | ✅ Complete: real list prices and measured tokens (calculator share links pending) |
 | G-3 | Every member has a role log for their Sprint 1 role | [M1](role-logs/M1-client-lead.md) · [M2](role-logs/M2-solution-architect.md) · [M3](role-logs/M3-platform-devops.md) · [M4](role-logs/M4-trust-eval.md) | ⚠️ M1 complete; M2–M4 are stubs saying "member not available". M5–M9 had no Sprint 1 role |
 
 ## 2. Increments
@@ -27,7 +27,7 @@
 | 1.3 | Interviews + inventory | ✅ 3 role-played interviews (+3 more); 8-system inventory | Two system owners unknown |
 | 1.4 | Success criteria | ✅ 8 metrics + G1 gate; accuracy, time, cost, safety; one full eval spec | Sponsor sign-off |
 | 1.5 | Problem statement | ✅ content · ❌ client confirmation | Confirmation session |
-| 1.6 | Process map + ROI | ✅ as-is, to-be, gap; ROI v1.1 with sensitivity line | Touch-time measurement (full pack) |
+| 1.6 | Process map + ROI | ✅ as-is, to-be, gap; ROI v1.2 with sensitivity line and swing ranking; [value narrative](../../docs/02-value/04-value-narrative.md) | Touch-time measurement (full pack) |
 | 1.7 | Token and cost model | ✅ tokens by step; A and B costed (+C rough); sensitivity · ⚠️ teaching prices | Pricing Calculator links |
 | 1.8 | Options matrix | ✅ three options scored; B preferred; "when we would choose differently" | Cross-role review |
 | 1.9 | Sprint review | ✅ this file + [readout](readout.md) | 10-minute readout to be delivered; individual design assessment (Day 6) |
