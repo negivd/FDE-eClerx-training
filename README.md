@@ -4,6 +4,39 @@ The evolving project of the Hatchtra FDE Capability Program (Technology Track). 
 
 Brief: [Evolving_Project_Settlement_Desk_Copilot.pdf](Evolving_Project_Settlement_Desk_Copilot.pdf). Docs: [docs/](docs/). Team process and role logs: [team/](team/).
 
+## Team G4 and Sprint 1 roles
+
+Full charter: [team/charter.md](team/charter.md). Sprint 1 status: [team/sprint-01/review.md](team/sprint-01/review.md).
+
+| ID | Member | Sprint 1 role | Sprint 1 |
+|----|--------|---------------|----------|
+| M1 | Vishwadeep Negi (TL 1) | 1 · Client Lead | Active |
+| M2 | Tejas Gangole | 2 · Solution Architect | Not available |
+| M3 | Kalpana Nirmalkar | 4 · Platform and DevOps | Not available |
+| M4 | Prashant Tat | 5 · Trust and Eval | Not available |
+| M5 | Rutuja Ananda Phapale | To be allocated | Not available |
+| M6 | Rajiv Verma | To be allocated | Not available |
+| M7 | Saurav Sanjeev Patil (new addition) | To be allocated | Not available |
+| M8 | Harshal Joshi (TL 2) | To be allocated | Not available |
+| M9 | Deepak Dhage (TL 1) | To be allocated | Not available |
+
+> **Note:** team members were **not available in Sprint 1**. The role mapping above records ownership, but **Vishwadeep Negi (M1) did all Sprint 1 activity**, including the unassigned AI Builder role (3). Each Sprint 1 document names the role that owns it and says it was prepared by M1.
+
+- **Pilot slice:** SSI mismatch and missing or wrong allocation breaks first (48–55% of volume). The copilot does read-only lookups, cites the SOP section and drafts a correction or counterparty message. **An analyst approves every outbound message and every batch line.** The other four break types get classification and the cited SOP only.
+- **Problem statement:** [docs/01-discovery/06-problem-statement.md](docs/01-discovery/06-problem-statement.md), v1. **Confirmation date: pending** (awaiting the client role-player).
+
+## GitHub repository
+
+| Item | Value |
+|------|-------|
+| URL | https://github.com/negivd/FDE-eClerx-training |
+| Owner | `negivd` (Vishwadeep Negi) |
+| Clone | `git clone https://github.com/negivd/FDE-eClerx-training.git` |
+| Default branch | `main`. CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)) runs on every push to `main` and on every PR |
+| Branches | One branch per increment or sprint package, e.g. `sprint-01-deliverables`, `inc-2.1-triage-call` |
+| PRs | Use the [PR template](.github/pull_request_template.md). The reviewer must hold a **different role** from the author. Disclose AI assistance |
+| Collaborators | Team members must be added under *Settings → Collaborators → Add people* and accept the email invite before they can be requested as reviewers. On GitHub, a PR author cannot approve their own PR |
+
 | Part | Stack | Tooling |
 |------|-------|---------|
 | [backend/](backend/) | Python 3.12, FastAPI, LangGraph, MCP, boto3 (Bedrock) | uv, ruff, pytest |

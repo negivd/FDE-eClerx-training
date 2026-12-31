@@ -1,6 +1,6 @@
 # 06 · Eval
 
-How we know the copilot is right and safe, measured against the Sprint 1 success criteria. Datasets and scripts are in [../evals/](../evals/). This folder holds the strategy, rubrics and reports.
+How we know the copilot is right and safe, measured against the Sprint 1 success criteria. Datasets and scripts are in [../evals/](../../evals/). This folder holds the strategy, rubrics and reports.
 
 **Sprint 1 (metrics), Sprint 2 (baseline), Sprint 4 (main)** · **Owner:** Trust and Eval · **Contributors:** Client Lead (golden Q&A with the SME), AI Builder (prompt and retrieval fixes) · **Reviewer:** a different role
 

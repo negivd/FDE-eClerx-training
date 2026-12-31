@@ -4,10 +4,10 @@
 |-------|-------|
 | Increment | 1.1 |
 | Sprint | 1 |
-| Owner (role / member) | Client Lead / M1 |
-| Reviewer (different role) | Trust and Eval / M5 |
+| Owner (role / member) | Client Lead / M1 Vishwadeep Negi |
+| Reviewer (different role) | Pending: no cross-role reviewer available in Sprint 1 (Trust and Eval M4 not available) |
 | Status | Draft |
-| Last updated | 2026-12-28 |
+| Last updated | 2026-12-30 (v1.1: stakeholders added from the Day 2 live notes) |
 
 **Purpose.** Show who at Northbridge Securities (fictional) can make the Settlement Desk Copilot (SDC) succeed or stop it, what each person needs before saying yes, and how we will engage them in discovery (Days 1–2).
 
@@ -24,6 +24,13 @@
 | S7 | **Core settlement system owner** | Owns Settlement Core (legacy, no API) | Nothing writes into the core without control | Protective of the legacy system | "We are not opening an API." | High | Low | We use the existing batch-file pattern, never a new API, and a human approves every batch line | Integration blocked; no to-be process for writes |
 | S8 | **Counterparty operations** (external) | Receives our messages | Clear, correct, polite messages | Not in the room; affected by outputs | n/a | Low | Low | Messages that are accurate, specific and professional | Relationship damage, slower affirmations, reputational risk |
 | S9 | **COO** (Sprint 4 executive audience) | Final go / no-go on pilot-to-scale | Value vs cost, risk in plain language | Not yet engaged | n/a | High | Low (today) | Before and after numbers against baseline, cost per break, risks and controls | Pilot stalls at the scale decision |
+| S10 | **Finance business partner** | Owns the cost per fail and the loaded analyst cost | Real numbers behind the value case | Not yet engaged | n/a | Medium | Low | A cost model that uses Finance's figures | ROI challenged at the budget decision |
+| S11 | **Reference data team** | Owns SSI changes (through a form) | SSI records stay correct; no back-door changes | Unknown | n/a | Medium | Medium | The copilot never edits SSI. It routes change requests to their form | SSI integrity incident |
+| S12 | **Funding / securities-lending desk** | Decides insufficient-securities breaks | Clean, early alerts | Unknown | n/a | Medium | Medium | "Flag, don't decide": alerts with the facts gathered | Wrong funding decisions blamed on the tool |
+| S13 | **Records management** | Audit-log retention | Retention period and immutability | Unknown | n/a | Medium | Low | Retention matches the trade record; WORM storage if required | Audit trail fails a regulatory check |
+| S14 | **AI governance panel** (Sprint 3) | Approves the pilot from an AI-risk view | Human oversight, explainability | Not yet engaged | n/a | High | Low | Four-eyes evidence, eval results, threat model | Pilot blocked at the Sprint 3 panel |
+
+**Added in v1.1** (from the [Day 2 live notes](02a-interview-live-notes.md#new-stakeholders-surfaced-update-01-stakeholder-mapmd)): S10–S14. They are not yet on the grid. Place them at Sprint 2 planning.
 
 **Roles required by acceptance criteria:** champion = S1, sceptic = S6, gatekeeper = S4.
 
