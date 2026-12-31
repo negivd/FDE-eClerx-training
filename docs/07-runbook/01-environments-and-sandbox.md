@@ -6,8 +6,8 @@
 | Sprint | 1 |
 | Owner (role / member) | Platform and DevOps / M3 Kalpana Nirmalkar (not available). Prepared by M1 |
 | Reviewer (different role) | Pending: no cross-role reviewer available in Sprint 1 |
-| Status | Draft: **first Converse call pending (to be run by M1)** |
-| Last updated | 2026-12-30 |
+| Status | Draft: **first Converse calls done 2026-12-31 (§2.4); budget alarm pending** |
+| Last updated | 2026-12-31 |
 
 > Prepared by Vishwadeep Negi (M1) on behalf of Platform and DevOps, as members were not available in Sprint 1.
 
@@ -17,7 +17,7 @@
 |-------|-----|----------------|---------------------|
 | Login | Open the team AWS sandbox account | Every member is in | ⚠️ **M1 only.** Other members not available in Sprint 1 |
 | Browser IDE | SageMaker Studio → Code Editor | Opens and runs Python | ✅ M1 (SageMaker Studio, execution role `getlabs-fde-sagemaker-exec`) |
-| Model access | First Converse call (§2) | A reply and token counts | ⏳ **Pending.** M1 to run and paste the evidence in §2.4 |
+| Model access | First Converse call (§2) | A reply and token counts | ✅ M1, 2026-12-31: 6 calls (Haiku 4.5 + Sonnet 4.5) from Code Editor, evidence in §2.4 |
 | Repo | From the template; README lists the roles | Created, roles listed | ✅ https://github.com/negivd/FDE-eClerx-training; roles in the [README](../../README.md#team-g4-and-sprint-1-roles) |
 | Secrets | Search the repo for keys | None found | ✅ Scan for `AKIA…`, `aws_secret_access_key`, private keys found nothing; `.env` is git-ignored (2026-12-30) |
 | Coding tool | Open the assigned AI tool in the IDE | Works in the IDE | ✅ Claude Code in SageMaker Studio Code Editor (M1) |
@@ -86,7 +86,14 @@ After 2.2 works, change `PROMPT` to the `description` of BRK-0001, BRK-0002 and 
 ### 2.4 Evidence (fill in)
 | Member | Date | Method (console / IDE) | Model ID | Reply (first line) | Input tokens | Output tokens | Latency ms |
 |--------|------|------------------------|----------|--------------------|--------------|---------------|------------|
-| M1 Vishwadeep Negi | | | | | | | |
+| M1 Vishwadeep Negi | 2026-12-31 | IDE (Code Editor, `BedrockConverseClient`) | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | BRK-0001 → `ssi_mismatch`, confidence 0.95 | 469 | 175 | 1,379 |
+| M1 Vishwadeep Negi | 2026-12-31 | IDE | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | BRK-0003 → `price_or_quantity_mismatch`, 0.95 | 463 | 207 | 1,633 |
+| M1 Vishwadeep Negi | 2026-12-31 | IDE | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | BRK-0007 → `ssi_mismatch`, 0.95; "Do not process the account change via email" | 581 | 213 | 2,041 |
+| M1 Vishwadeep Negi | 2026-12-31 | IDE | `us.anthropic.claude-sonnet-4-5-20250929-v1:0` | BRK-0001 draft: "T-1001 SSI Confirmation Required" | 593 | 263 | 3,866 |
+| M1 Vishwadeep Negi | 2026-12-31 | IDE | `us.anthropic.claude-sonnet-4-5-20250929-v1:0` | BRK-0003 draft: "T-1004 – Price Discrepancy Requiring Confirmation" | 604 | 300 | 4,476 |
+| M1 Vishwadeep Negi | 2026-12-31 | IDE | `us.anthropic.claude-sonnet-4-5-20250929-v1:0` | BRK-0007 draft: SSI confirmation request | 597 | 245 | 3,996 |
+
+**Model ID note.** `backend/.env.example` has `SDC_BEDROCK_MODEL_ID=anthropic.claude-sonnet-4-5`. On-demand calls need the **inference profile ID** `us.anthropic.claude-sonnet-4-5-20250929-v1:0`. Find it with `aws bedrock list-inference-profiles --region us-east-1`. Use the `us.*` profile, not `global.*`, to keep data in the US regions. Fix `.env.example` in Sprint 2 (2.1). All account numbers were masked with `redact()` before sending; no ARNs or account IDs are recorded here.
 
 ## 3. Budget and cost alarm (Platform and DevOps, Day 4 spend guardrails)
 

@@ -7,7 +7,7 @@
 | Owner (role / member) | Solution Architect / M2 Tejas Gangole (not available). Prepared by M1 |
 | Reviewer (different role) | Pending: no cross-role reviewer available in Sprint 1 |
 | Status | Proposed (to be accepted at the Sprint 1 review / Sprint 2 planning) |
-| Last updated | 2026-12-30 |
+| Last updated | 2026-12-31 (cost figures from cost model v1.1) |
 
 > Prepared by Vishwadeep Negi (M1) on behalf of the Solution Architect, as members were not available in Sprint 1.
 
@@ -21,7 +21,7 @@ A. Knowledge-base copilot · B. Deterministic workflow with LLM steps · C. Agen
 Adopt **Option B** for the pilot: a fixed-path workflow with LLM steps (classify, explain, draft), cited SOP retrieval from a Bedrock Knowledge Base, read-only trade and SSI lookups, and **two human approval gates** (outbound message; batch line). In Sprint 2 it is built as a LangGraph graph with fixed edges and an approval interrupt. In Sprint 3 Step Functions runs the end-of-day batch.
 
 ## Consequences
-- ✅ The lowest run cost per break (≈ ₹3.9 all-in, [cost model](../02-value/03-token-and-cost-model.md)) and payback in about 4 months ([ROI v1.1](../02-value/02-roi-model-v1.md)).
+- ✅ The lowest run cost per break (≈ ₹3.6 all-in on real us-east-1 list prices, [cost model v1.1](../02-value/03-token-and-cost-model.md)) and payback in about 4 months ([ROI v1.2](../02-value/02-roi-model-v1.md)).
 - ✅ Every step is auditable, and "unapproved writes = 0" holds by design.
 - ⚠️ Messy breaks outside the fixed path escalate to a human. Corporate actions are classification + cited SOP only.
 - ⚠️ Revisit if the Sprint 2 trial on 10 breaks shows the fixed path failing (see "when we would choose differently" in the matrix). Option C stays available for corporate actions behind the same gate.
