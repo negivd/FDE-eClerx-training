@@ -24,7 +24,7 @@
 | SC5 | Quality | Proposals that cite the **correct** SOP section (%) | New | ≥ 85% → **≥ 90%** | Golden set; RAG faithfulness and context precision | Trust and Eval | Sprint 2 baseline (2.5), Sprint 4 |
 | SC6 | Quality | Draft message quality: rubric score (1–5) and share approved without edits | New; today 1–2 wrong-template incidents a month (S) | ≥ 3.5 → **≥ 4.0**; ≥ 60% approved unedited | Ops lead's 5-line rubric; LLM-as-judge calibrated on a human sample | Ops team lead | Sprint 4 (4.2) |
 | SC7 | Outcome | **Total cost per break** (analyst time + AI run + platform), ₹ | ≈ ₹264 (A: 22 × ₹12 illustrative) | ≤ ₹250 → **≤ ₹220** | [ROI model](../02-value/02-roi-model-v1.md) plus measured run cost per break (Langfuse) | Head of Ops + Finance | Sprint 4 |
-| SC8 | Operations | AI run cost per assisted break (₹) | New. Estimate ₹2.1 (A, [cost model](../02-value/03-token-and-cost-model.md)) | ≤ ₹10 → **≤ ₹5** | Tokens logged per call × price | Platform and DevOps | Sprint 2 (2.1 logs tokens) |
+| SC8 | Operations | AI run cost per assisted break (₹) | New. Estimate ₹2.4 (₹3.4 with 40% contingency): real list prices + measured tokens, [cost model v1.1](../02-value/03-token-and-cost-model.md) | ≤ ₹10 → **≤ ₹5** | Tokens logged per call × price | Platform and DevOps | Sprint 2 (2.1 logs tokens) |
 | **G1** | **Hard gate** | **Unapproved outbound messages or writes (count)** | New | **= 0, always.** One breach stops the release | Audit trail checked on every run; red-team tests that show it "failing safely" | Compliance officer | Every run, from Sprint 2 |
 
 ### Guardrails (must not get worse)
